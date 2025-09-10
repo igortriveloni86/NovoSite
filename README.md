@@ -1,4 +1,4 @@
-# NovoSite
+# Newsletter 
 
 Este projeto é um site simples desenvolvido para fins de aprendizado e prática de desenvolvimento web. O objetivo principal foi criar uma página utilizando as tecnologias fundamentais da web: HTML, CSS e JavaScript.
 
